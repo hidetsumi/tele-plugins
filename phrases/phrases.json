@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-23T19:51:38Z",
+  "updatedAt": "2026-12-01T01:17:33Z",
   "categories": [
     {
       "id": "extreme_heat",
@@ -43,6 +43,16 @@
           "text": "Ni la sombra te rescata hoy",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Es un horno la calle, guardate",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Se prende fuego el asfalto, posta",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -88,6 +98,16 @@
           "text": "Está para pelar la pelopincho",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Sofocante mal, pasame el tereré",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Prendé el aire o no la contás",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -133,6 +153,16 @@
           "text": "Salí en remera y shorts, de una",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Un lujo de día, salí un rato",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Está re lindo para la plaza",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -178,6 +208,16 @@
           "text": "Clima ideal para andar en bici",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Una belleza total, salí a pasear",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Qué lujo de clima, disfrutalo",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -223,6 +263,16 @@
           "text": "Climatito de buzo y mate amargo",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Metete un bucito que refrescó",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Campera liviana y sale caminata",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -268,6 +318,16 @@
           "text": "Salí en camperón o sufrís mal",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Qué fresquete, ponete el gorro",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Guardate temprano que hace frío",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -312,6 +372,16 @@
           "text": "No hay campera que alcance hoy",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Mamita, qué chucho de frío",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Te congelás en dos minutos",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -357,6 +427,16 @@
           "text": "Caen chuzas de punta, guardate",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Salí con piloto que te empapás",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Pinta peli y pochoclos con lluvia",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -397,6 +477,16 @@
           "text": "Tremendos rayos, quedate adentro",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Ojo con los rayos, quedate en casa",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Relámpagos a pleno, cerrá la ventana",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     },
@@ -432,6 +522,16 @@
           "text": "Cayó aguanieve, insólito posta",
           "source": "ai",
           "addedAt": "2026-11-23"
+        },
+        {
+          "text": "Caen copitos, mirá por la ventana",
+          "source": "ai",
+          "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Cayó nieve de nuevo, qué flash",
+          "source": "ai",
+          "addedAt": "2026-12-01"
         }
       ]
     }
