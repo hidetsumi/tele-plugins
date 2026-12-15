@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T01:17:33Z",
+  "updatedAt": "2026-12-15T09:35:41Z",
   "categories": [
     {
       "id": "extreme_heat",
@@ -53,6 +53,16 @@
           "text": "Se prende fuego el asfalto, posta",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Ni en patas aguantás el piso hoy",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Te liquidó el calor, no te muevas",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -108,6 +118,16 @@
           "text": "Prendé el aire o no la contás",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Qué pesadez, sale birra bien fría",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Día para vivir abajo del ventilador",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -163,6 +183,16 @@
           "text": "Está re lindo para la plaza",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Clima perfecto para clavar bermuda",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Una joyita de día, armá el picadito",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -218,6 +248,16 @@
           "text": "Qué lujo de clima, disfrutalo",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Ni transpirás ni temblás, qué golazo",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Abrí las ventanas y que corra el aire",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -273,6 +313,16 @@
           "text": "Campera liviana y sale caminata",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Buzo canguro y estás re joya",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Baja el sol y te da frío, ojo",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -328,6 +378,16 @@
           "text": "Guardate temprano que hace frío",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Está para unas buenas lentejas",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Salí abrigado hasta los dientes",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -382,6 +442,16 @@
           "text": "Te congelás en dos minutos",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Salís y se te congela la nariz",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Dos pares de medias y a la cucha",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -437,6 +507,16 @@
           "text": "Pinta peli y pochoclos con lluvia",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Cuidado con las baldosas flojas, che",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Día gris, sale siesta con la lluvia",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -487,6 +567,16 @@
           "text": "Relámpagos a pleno, cerrá la ventana",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Meté la ropa que se pudre todo",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Guarda con el granizo, tapá el auto",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     },
@@ -532,6 +622,16 @@
           "text": "Cayó nieve de nuevo, qué flash",
           "source": "ai",
           "addedAt": "2026-12-01"
+        },
+        {
+          "text": "Armá un muñeco de nieve en el balcón",
+          "source": "ai",
+          "addedAt": "2026-12-15"
+        },
+        {
+          "text": "¡Está nevando posta, mirá qué locura!",
+          "source": "ai",
+          "addedAt": "2026-12-15"
         }
       ]
     }
