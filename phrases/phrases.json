@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T09:35:41Z",
+  "updatedAt": "2026-12-21T20:51:58Z",
   "categories": [
     {
       "id": "extreme_heat",
@@ -63,6 +63,16 @@
           "text": "Te liquidó el calor, no te muevas",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Sos una pava hirviendo, no salgas",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Te brota la transpiración al toque",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -128,6 +138,16 @@
           "text": "Día para vivir abajo del ventilador",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Meté una ducha fría y no jodas",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Buscá la sombra y no te quemes",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -193,6 +213,16 @@
           "text": "Una joyita de día, armá el picadito",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Está para clavar sillita en la vereda",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Tarde impecable para un heladito",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -258,6 +288,16 @@
           "text": "Abrí las ventanas y que corra el aire",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "El mejor clima del año, disfrutalo",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Clima perfecto para matear afuera",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -323,6 +363,16 @@
           "text": "Baja el sol y te da frío, ojo",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Clavá camperita que está ventoso",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Buzo puesto y sale charla en el banco",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -388,6 +438,16 @@
           "text": "Salí abrigado hasta los dientes",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Prendé el horno y tirate al sillón",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Tomate un café doble para zafar",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -452,6 +512,16 @@
           "text": "Dos pares de medias y a la cucha",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Dientes castañeando, qué helada",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Bajo cero la sensación, una locura",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -517,6 +587,16 @@
           "text": "Día gris, sale siesta con la lluvia",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Lindo para amasar unos pasteles",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "El paraguas se te da vuelta de una",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -577,6 +657,16 @@
           "text": "Guarda con el granizo, tapá el auto",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Cerrá todo que se vuela la chapa",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Se puso negra la tarde, resguardate",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     },
@@ -632,6 +722,16 @@
           "text": "¡Está nevando posta, mirá qué locura!",
           "source": "ai",
           "addedAt": "2026-12-15"
+        },
+        {
+          "text": "Nevada histórica, no lo puedo creer",
+          "source": "ai",
+          "addedAt": "2026-12-21"
+        },
+        {
+          "text": "Ponete los guantes que se congeló todo",
+          "source": "ai",
+          "addedAt": "2026-12-21"
         }
       ]
     }
